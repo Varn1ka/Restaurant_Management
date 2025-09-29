@@ -1,0 +1,4 @@
+com\restaurant\dao\MenuDAO.class
+com\restaurant\app\MenuApp.class
+com\restaurant\model\Menu.class
+com\restaurant\service\MenuService.class
